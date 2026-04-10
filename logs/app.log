@@ -1,0 +1,48 @@
+[2026-03-26 04:49:18] INFO [app] - {"event": "session_start", "timestamp": "2026-03-26T04:49:18.891286", "session_id": "9a523b3c"}
+[2026-03-26 04:49:20] INFO [app] - {"event": "model_load", "timestamp": "2026-03-26T04:49:20.732697", "model_name": "naivebayesgendermodel", "load_time_seconds": 1.811, "success": true}
+[2026-03-26 04:51:19] INFO [app] - {"event": "session_start", "timestamp": "2026-03-26T04:51:19.080152", "session_id": "sess_000"}
+[2026-03-26 04:51:19] INFO [app] - {"event": "session_start", "timestamp": "2026-03-26T04:51:19.080415", "session_id": "sess_001"}
+[2026-03-26 04:51:19] INFO [app] - {"event": "session_start", "timestamp": "2026-03-26T04:51:19.080688", "session_id": "sess_002"}
+[2026-03-26 04:51:19] INFO [app] - {"event": "model_load", "timestamp": "2026-03-26T04:51:19.080740", "model_name": "naivebayesgendermodel", "load_time_seconds": 2.34, "success": true}
+[2026-03-26 04:51:19] ERROR [app] - {"event": "model_load_failed", "timestamp": "2026-03-26T04:51:19.080802", "model_name": "naivebayesgendermodel", "error": "File not found"}
+[2026-03-26 04:51:19] ERROR [app] - {"event": "app_error", "timestamp": "2026-03-26T04:51:19.081192", "error_type": "prediction_error", "message": "CUDA out of memory", "session_id": "sess_001"}
+[2026-03-26 04:51:19] ERROR [app] - {"event": "app_error", "timestamp": "2026-03-26T04:51:19.087393", "error_type": "ModelNotFound", "message": "Model file missing at models/naivebayesgendermodel.pkl", "session_id": "sess_001"}
+[2026-03-26 04:51:19] ERROR [app] - {"event": "app_error", "timestamp": "2026-03-26T04:51:19.087536", "error_type": "VectorizerError", "message": "CountVectorizer transform failed: input shape mismatch", "session_id": "sess_001"}
+[2026-03-26 04:51:19] ERROR [app] - {"event": "app_error", "timestamp": "2026-03-26T04:51:19.087624", "error_type": "MemoryError", "message": "Cannot allocate 4GB for model weights", "session_id": "sess_001"}
+[2026-03-26 04:51:19] ERROR [app] - {"event": "app_error", "timestamp": "2026-03-26T04:51:19.087713", "error_type": "TimeoutError", "message": "Prediction timed out after 30s", "session_id": "sess_001"}
+[2026-03-26 04:53:37] INFO [app] - {"event": "session_start", "timestamp": "2026-03-26T04:53:37.570557", "session_id": "63807b3d"}
+[2026-03-26 04:54:17] INFO [app] - {"event": "session_start", "timestamp": "2026-03-26T04:54:17.269185", "session_id": "9abc02af"}
+[2026-03-26 02:36:41] INFO [app] - {"event": "session_start", "timestamp": "2026-03-26T06:36:41.493322", "session_id": "c5338f59"}
+[2026-03-26 02:36:43] INFO [app] - {"event": "model_load", "timestamp": "2026-03-26T06:36:43.045947", "model_name": "naivebayesgendermodel", "load_time_seconds": 1.5341, "success": true}
+[2026-03-26 02:36:59] INFO [app] - {"event": "session_start", "timestamp": "2026-03-26T06:36:59.981935", "session_id": "sess_000"}
+[2026-03-26 02:36:59] INFO [app] - {"event": "session_start", "timestamp": "2026-03-26T06:36:59.982126", "session_id": "sess_001"}
+[2026-03-26 02:36:59] INFO [app] - {"event": "session_start", "timestamp": "2026-03-26T06:36:59.982182", "session_id": "sess_002"}
+[2026-03-26 02:36:59] INFO [app] - {"event": "model_load", "timestamp": "2026-03-26T06:36:59.982213", "model_name": "naivebayesgendermodel", "load_time_seconds": 2.34, "success": true}
+[2026-03-26 02:36:59] ERROR [app] - {"event": "model_load_failed", "timestamp": "2026-03-26T06:36:59.982244", "model_name": "naivebayesgendermodel", "error": "File not found"}
+[2026-03-26 02:36:59] ERROR [app] - {"event": "app_error", "timestamp": "2026-03-26T06:36:59.982370", "error_type": "prediction_error", "message": "CUDA out of memory", "session_id": "sess_001"}
+[2026-03-26 02:36:59] ERROR [app] - {"event": "app_error", "timestamp": "2026-03-26T06:36:59.984817", "error_type": "ModelNotFound", "message": "Model file missing at models/naivebayesgendermodel.pkl", "session_id": "sess_001"}
+[2026-03-26 02:36:59] ERROR [app] - {"event": "app_error", "timestamp": "2026-03-26T06:36:59.984862", "error_type": "VectorizerError", "message": "CountVectorizer transform failed: input shape mismatch", "session_id": "sess_001"}
+[2026-03-26 02:36:59] ERROR [app] - {"event": "app_error", "timestamp": "2026-03-26T06:36:59.984899", "error_type": "MemoryError", "message": "Cannot allocate 4GB for model weights", "session_id": "sess_001"}
+[2026-03-26 02:36:59] ERROR [app] - {"event": "app_error", "timestamp": "2026-03-26T06:36:59.984928", "error_type": "TimeoutError", "message": "Prediction timed out after 30s", "session_id": "sess_001"}
+[2026-03-26 02:37:26] INFO [app] - {"event": "session_start", "timestamp": "2026-03-26T06:37:26.149145", "session_id": "sess_000"}
+[2026-03-26 02:37:26] INFO [app] - {"event": "session_start", "timestamp": "2026-03-26T06:37:26.149724", "session_id": "sess_001"}
+[2026-03-26 02:37:26] INFO [app] - {"event": "session_start", "timestamp": "2026-03-26T06:37:26.150110", "session_id": "sess_002"}
+[2026-03-26 02:37:26] INFO [app] - {"event": "model_load", "timestamp": "2026-03-26T06:37:26.150308", "model_name": "naivebayesgendermodel", "load_time_seconds": 2.34, "success": true}
+[2026-03-26 02:37:26] ERROR [app] - {"event": "model_load_failed", "timestamp": "2026-03-26T06:37:26.150370", "model_name": "naivebayesgendermodel", "error": "File not found"}
+[2026-03-26 02:37:26] ERROR [app] - {"event": "app_error", "timestamp": "2026-03-26T06:37:26.150597", "error_type": "prediction_error", "message": "CUDA out of memory", "session_id": "sess_001"}
+[2026-03-26 02:37:26] ERROR [app] - {"event": "app_error", "timestamp": "2026-03-26T06:37:26.156824", "error_type": "ModelNotFound", "message": "Model file missing at models/naivebayesgendermodel.pkl", "session_id": "sess_001"}
+[2026-03-26 02:37:26] ERROR [app] - {"event": "app_error", "timestamp": "2026-03-26T06:37:26.156999", "error_type": "VectorizerError", "message": "CountVectorizer transform failed: input shape mismatch", "session_id": "sess_001"}
+[2026-03-26 02:37:26] ERROR [app] - {"event": "app_error", "timestamp": "2026-03-26T06:37:26.157107", "error_type": "MemoryError", "message": "Cannot allocate 4GB for model weights", "session_id": "sess_001"}
+[2026-03-26 02:37:26] ERROR [app] - {"event": "app_error", "timestamp": "2026-03-26T06:37:26.157224", "error_type": "TimeoutError", "message": "Prediction timed out after 30s", "session_id": "sess_001"}
+[2026-04-07 09:04:08] INFO [app] - {"event": "session_start", "timestamp": "2026-04-07T13:04:08.555946", "session_id": "83cc249b"}
+[2026-04-07 09:04:13] INFO [app] - {"event": "model_load", "timestamp": "2026-04-07T13:04:13.316155", "model_name": "naivebayesgendermodel", "load_time_seconds": 4.6699, "success": true}
+[2026-04-07 09:11:44] INFO [app] - {"event": "session_start", "timestamp": "2026-04-07T13:11:44.940250", "session_id": "sess_000"}
+[2026-04-07 09:11:44] INFO [app] - {"event": "session_start", "timestamp": "2026-04-07T13:11:44.940496", "session_id": "sess_001"}
+[2026-04-07 09:11:44] INFO [app] - {"event": "session_start", "timestamp": "2026-04-07T13:11:44.940587", "session_id": "sess_002"}
+[2026-04-07 09:11:44] INFO [app] - {"event": "model_load", "timestamp": "2026-04-07T13:11:44.940712", "model_name": "naivebayesgendermodel", "load_time_seconds": 2.34, "success": true}
+[2026-04-07 09:11:44] ERROR [app] - {"event": "model_load_failed", "timestamp": "2026-04-07T13:11:44.941059", "model_name": "naivebayesgendermodel", "error": "File not found"}
+[2026-04-07 09:11:44] ERROR [app] - {"event": "app_error", "timestamp": "2026-04-07T13:11:44.942085", "error_type": "prediction_error", "message": "CUDA out of memory", "session_id": "sess_001"}
+[2026-04-07 09:11:44] ERROR [app] - {"event": "app_error", "timestamp": "2026-04-07T13:11:44.947145", "error_type": "ModelNotFound", "message": "Model file missing at models/naivebayesgendermodel.pkl", "session_id": "sess_001"}
+[2026-04-07 09:11:44] ERROR [app] - {"event": "app_error", "timestamp": "2026-04-07T13:11:44.947216", "error_type": "VectorizerError", "message": "CountVectorizer transform failed: input shape mismatch", "session_id": "sess_001"}
+[2026-04-07 09:11:44] ERROR [app] - {"event": "app_error", "timestamp": "2026-04-07T13:11:44.947248", "error_type": "MemoryError", "message": "Cannot allocate 4GB for model weights", "session_id": "sess_001"}
+[2026-04-07 09:11:44] ERROR [app] - {"event": "app_error", "timestamp": "2026-04-07T13:11:44.947286", "error_type": "TimeoutError", "message": "Prediction timed out after 30s", "session_id": "sess_001"}
